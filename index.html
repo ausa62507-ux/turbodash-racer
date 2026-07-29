@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>TurboDash Racer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+      <div id="lapDisplay">Lap: 1 / 3</div>
+      <div id="scoreDisplay">Score: 0</div>
+      <div id="speedDisplay">Speed: 0</div>
+    </div>
+
+    <div id="startScreen" class="overlay">
+      <h1>🏎️ TurboDash Racer</h1>
+      <p>Hard Mode: Dodge traffic, survive 3 laps!</p>
+      <button id="startBtn">START RACE</button>
+    </div>
+
+    <div id="gameOverScreen" class="overlay hidden">
+      <h1>💥 Crashed!</h1>
+      <p id="finalScoreText">Score: 0</p>
+      <button id="restartBtn">TRY AGAIN</button>
+    </div>
+
+    <div id="winScreen" class="overlay hidden">
+      <h1>🏁 You Finished!</h1>
+      <p id="winScoreText">Score: 0</p>
+      <button id="winRestartBtn">RACE AGAIN</button>
+    </div>
+
+    <div id="controls">
+      <button id="leftBtn" class="ctrl-btn">◀</button>
+      <button id="rightBtn" class="ctrl-btn">▶</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
